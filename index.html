@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escola Estadual Fernando Pessoa</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/logo_fp_png.png" type="image/png">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a class="logo" href="index.html" aria-label="Página inicial">
+        <div class="logo-icon">
+          <img src="assets/logo_fp_png.png" alt="Logo Fernando Pessoa" id="leo">
+        </div>
+        <div class="logo-text">
+          <h1>E.E.E.I. Fernando Pessoa</h1>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a class="nav-btn active" href="#inicio">Início</a>
+        <a class="nav-btn" href="adm.html">Administração</a>
+        <a class="nav-btn" href="ds.html">Desenvolvimento de Sistemas</a>
+        <a class="nav-btn" href="portfolio.html">Portfólio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section id="inicio" class="section active">
+      <div class="hero">
+        <div class="container">
+          <div class="hero-content reveal">
+            <h1 class="hero-title">
+              <span class="highlight" data-admin-dblclick>Fernando</span>
+              Pessoa
+            </h1>
+
+            <p class="hero-description">
+              A Escola Estadual de Ensino Integral Fernando Pessoa, mais conhecida como
+              PEI Fernando Pessoa, tem uma história de dedicação à educação e formação
+              de jovens.
+            </p>
+
+            <p class="hero-description">
+              Este espaço apresenta os cursos técnicos de
+              <a class="highlight hero-course-link" href="adm.html">Administração</a> e
+              <a class="highlight hero-course-link" href="ds.html">Desenvolvimento de Sistemas</a>,
+              reunindo produções, projetos e registros das turmas.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-section" id="portfolio">
+        <div class="container">
+          <div class="about-grid">
+            <article class="stat-card reveal">
+              <div class="stat-icon">ADM</div>
+              <h3>Administração</h3>
+              <p>
+                Curso técnico voltado para comunicação, planejamento, organização,
+                documentos, finanças, logística e rotinas administrativas.
+              </p>
+              <a class="course-arrow" href="adm.html">Abrir página →</a>
+            </article>
+
+            <article class="stat-card reveal">
+              <div class="stat-icon">DS</div>
+              <h3>Desenvolvimento de Sistemas</h3>
+              <p>
+                Curso técnico voltado para lógica de programação, desenvolvimento web,
+                banco de dados, documentação, testes e criação de sistemas.
+              </p>
+              <a class="course-arrow" href="ds.html">Abrir página →</a>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-section">
+        <div class="container">
+          <div class="section-header reveal">
+            <h2>Portfólio dos cursos técnicos</h2>
+            <p>
+              Área preparada para inserir nomes dos alunos, links de projetos, fotos,
+              vídeos, currículos, apresentações e trabalhos desenvolvidos nas turmas.
+            </p>
+          </div>
+
+          <div class="courses-grid">
+            <article class="course-card reveal">
+              <div class="course-icon">DS</div>
+              <h3>Projetos de DS</h3>
+              <p>
+                Sites, sistemas, aplicativos, banco de dados, interfaces, documentação e
+                projetos publicados no GitHub.
+              </p>
+              <a class="course-arrow" href="portfolio.html#ds">Ver turmas →</a>
+            </article>
+
+            <article class="course-card reveal">
+              <div class="course-icon">ADM</div>
+              <h3>Projetos de ADM</h3>
+              <p>
+                Planos de negócio, pesquisas, apresentações, organização de empresas,
+                gestão e trabalhos de empreendedorismo.
+              </p>
+              <a class="course-arrow" href="portfolio.html#adm">Ver turmas →</a>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-section">
+        <div class="container">
+          <div class="video-box reveal">
+            <h2>Registro visual</h2>
+            <video src="Jonatas.mp4" controls preload="metadata"></video>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="supabase-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desenvolvimento de Sistemas | Fernando Pessoa</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/logo_fp_png.png" type="image/png">
+</head>
+<body data-course-key="ds" data-course-title="Desenvolvimento de Sistemas">
+  <header class="header">
+    <div class="container">
+      <a class="logo" href="index.html" aria-label="Página inicial">
+        <div class="logo-icon">
+          <img src="assets/logo_fp_png.png" alt="Logo Fernando Pessoa" id="leo">
+        </div>
+        <div class="logo-text">
+          <h1>E.E.E.I. Fernando Pessoa</h1>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a class="nav-btn" href="index.html">Início</a>
+        <a class="nav-btn" href="adm.html">Administração</a>
+        <a class="nav-btn active" href="ds.html">Desenvolvimento de Sistemas</a>
+        <a class="nav-btn" href="portfolio.html">Portfólio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="course-hero">
+      <div class="container">
+        <div class="course-header reveal">
+          <h1>Desenvolvimento de Sistemas</h1>
+          <p class="course-duration">Turmas: 3-B, 2-A e 2-D</p>
+          <p class="course-description">
+            Área dedicada aos projetos, portfólios e registros das turmas do curso técnico
+            em Desenvolvimento de Sistemas.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="video-section course-video-section">
+      <div class="container">
+        <div class="video-box reveal">
+          <div class="section-header compact">
+            <h2>Registro visual de DS</h2>
+            <p>Espaço para o vídeo principal do curso e registros gerais das turmas.</p>
+          </div>
+          <video src="Jonatas.mp4" controls preload="metadata"></video>
+        </div>
+      </div>
+    </section>
+
+    <section class="class-section">
+      <div class="container">
+        <div class="reference-block reveal">
+          <div class="section-header compact">
+            <h2>Turmas de Desenvolvimento de Sistemas</h2>
+            <p>
+              Espaço inspirado na página do professor, com descrição das salas, registros
+              visuais, visitas técnicas e culminâncias do curso.
+            </p>
+          </div>
+
+          <div class="turmas-container">
+            <article class="turma">
+              <h1 class="Turmas">3-B</h1>
+              <p class="course-description">
+                Turma voltada ao desenvolvimento completo de aplicações, com práticas de
+                front-end, back-end, banco de dados, programação mobile, documentação e
+                projetos multidisciplinares.
+              </p>
+            </article>
+
+            <article class="turma">
+              <h1 class="Turmas">2-A</h1>
+              <p class="course-description">
+                Turma em formação inicial e intermediária, com foco em lógica de programação,
+                HTML, CSS, JavaScript, banco de dados, metodologias ágeis e versionamento.
+              </p>
+            </article>
+
+            <article class="turma">
+              <h1 class="Turmas">2-D</h1>
+              <p class="course-description">
+                Turma dedicada à criação de páginas, sistemas simples, resolução de problemas
+                com programação e organização de projetos para portfólio técnico.
+              </p>
+            </article>
+          </div>
+
+          <div class="course-content">
+            <div class="carousel-container">
+              <h3>Registros e visitas técnicas</h3>
+              <div class="carousel" id="carousel-ds-visitas">
+                <div class="carousel-track">
+                  <div class="carousel-slide active">
+                    <img src="assets/profjonatas/desenvolvimento/3b/faculdade.jpg" alt="Visita técnica DS na Faculdade Engenheiro Salvador Arena">
+                    <div class="slide-caption">Faculdade Engenheiro Salvador Arena</div>
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="assets/profjonatas/desenvolvimento/IBM/IMG-20250523-WA0028.jpg" alt="Visita técnica DS na IBM">
+                    <div class="slide-caption">IBM</div>
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="assets/profjonatas/desenvolvimento/3b/inpe.webp" alt="Visita técnica DS no INPE">
+                    <div class="slide-caption">INPE</div>
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="assets/profjonatas/desenvolvimento/2b/INPE/IMG-20250806-WA0004.jpg" alt="Estudantes em visita técnica ao INPE">
+                    <div class="slide-caption">INPE 2025</div>
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="assets/profjonatas/desenvolvimento/Faculdade/IMG-20250922-WA0073.jpg" alt="Registro de estudantes de DS em visita técnica">
+                    <div class="slide-caption">Registro da turma</div>
+                  </div>
+                </div>
+                <button class="carousel-btn prev" type="button" onclick="prevSlide('ds-visitas')">‹</button>
+                <button class="carousel-btn next" type="button" onclick="nextSlide('ds-visitas')">›</button>
+              </div>
+            </div>
+
+            <div class="flashcards-container">
+              <h3>Visitas e experiências</h3>
+              <div class="flashcards-grid">
+                <div class="flashcard" onclick="flipCard(this)">
+                  <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                      <span class="flashcard-label">Visita técnica</span>
+                      <h4>INPE</h4>
+                      <p>Pesquisa espacial, dados e ciência aplicada.</p>
+                    </div>
+                    <div class="flashcard-back">
+                      <p>Espaço para registrar aprendizados sobre tecnologia, dados, ciência, satélites e pesquisa.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="flashcard" onclick="flipCard(this)">
+                  <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                      <span class="flashcard-label">Visita técnica</span>
+                      <h4>IBM</h4>
+                      <p>Carreira em tecnologia e mercado de trabalho.</p>
+                    </div>
+                    <div class="flashcard-back">
+                      <p>Espaço para registrar contato com mercado de trabalho, soft skills e carreira em tecnologia.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="flashcard" onclick="flipCard(this)">
+                  <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                      <span class="flashcard-label">Projetos</span>
+                      <h4>Culminância</h4>
+                      <p>Apresentações finais e soluções desenvolvidas.</p>
+                    </div>
+                    <div class="flashcard-back">
+                      <p>Espaço para registrar projetos interdisciplinares, apresentações e resultados das turmas.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="culminance-section">
+              <div class="section-header compact">
+                <h2>Culminâncias</h2>
+                <p>
+                  Área para registrar fotos das apresentações finais, feiras, projetos
+                  multidisciplinares e momentos de fechamento do curso.
+                </p>
+              </div>
+
+              <div class="carousel-container">
+                <h3>Galeria de culminâncias</h3>
+                <div class="carousel" id="carousel-ds-culminancias">
+                  <div class="carousel-track">
+                    <div class="carousel-slide active">
+                      <img src="assets/profjonatas/cumilancia/IMG-20250702-WA0009.jpg" alt="Culminância de Desenvolvimento de Sistemas">
+                      <div class="slide-caption">Culminâncias DS</div>
+                    </div>
+                    <div class="carousel-slide">
+                      <img src="assets/profjonatas/culminancia/Projeto Multidisciplinar2.jpg" alt="Projeto multidisciplinar apresentado na culminância">
+                      <div class="slide-caption">Projeto multidisciplinar</div>
+                    </div>
+                    <div class="carousel-slide">
+                      <img src="assets/profjonatas/culminancia/Grupo Projeto Multidisciplinar.jpg" alt="Grupo apresentando projeto multidisciplinar">
+                      <div class="slide-caption">Apresentações finais</div>
+                    </div>
+                    <div class="carousel-slide">
+                      <img src="assets/profjonatas/desenvolvimento/3b/Grupo Pesquisa.jpg" alt="Grupo de pesquisa da turma de DS">
+                      <div class="slide-caption">Pesquisa e desenvolvimento</div>
+                    </div>
+                  </div>
+                  <button class="carousel-btn prev" type="button" onclick="prevSlide('ds-culminancias')">‹</button>
+                  <button class="carousel-btn next" type="button" onclick="nextSlide('ds-culminancias')">›</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-header compact reveal">
+          <h2>Portfólios por sala</h2>
+          <p>Cards preparados para organizar os projetos e registros das turmas de DS.</p>
+        </div>
+
+        <div class="course-room-grid reveal">
+          <article class="room-card" id="ds-3b">
+            <h3>3-B</h3>
+            <p>Projetos completos, práticas integradoras, sistemas, interfaces e documentação.</p>
+            <a class="course-arrow" href="portfolio.html#ds">Ver no portfólio →</a>
+          </article>
+
+          <article class="room-card" id="ds-2a">
+            <h3>2-A</h3>
+            <p>Produções de lógica, HTML, CSS, JavaScript, banco de dados e versionamento.</p>
+            <a class="course-arrow" href="portfolio.html#ds">Ver no portfólio →</a>
+          </article>
+
+          <article class="room-card" id="ds-2d">
+            <h3>2-D</h3>
+            <p>Páginas, sistemas simples, resolução de problemas e organização de projetos.</p>
+            <a class="course-arrow" href="portfolio.html#ds">Ver no portfólio →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="supabase-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

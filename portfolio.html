@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio | Fernando Pessoa</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/logo_fp_png.png" type="image/png">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a class="logo" href="index.html" aria-label="Página inicial">
+        <div class="logo-icon">
+          <img src="assets/logo_fp_png.png" alt="Logo Fernando Pessoa" id="leo">
+        </div>
+        <div class="logo-text">
+          <h1>E.E.E.I. Fernando Pessoa</h1>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a class="nav-btn" href="index.html">Início</a>
+        <a class="nav-btn" href="adm.html">Administração</a>
+        <a class="nav-btn" href="ds.html">Desenvolvimento de Sistemas</a>
+        <a class="nav-btn active" href="portfolio.html">Portfólio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="course-hero portfolio-hero">
+      <div class="container">
+        <div class="course-header reveal">
+          <h1>Portfólio dos Técnicos</h1>
+          <p class="course-duration">DS e ADM</p>
+          <p class="course-description">
+            Página própria para organizar os projetos das turmas, separar cada sala e
+            acessar rapidamente os registros de cada curso técnico.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio-overview">
+      <div class="container">
+        <div class="portfolio-overview-grid reveal">
+          <article>
+            <span>02</span>
+            <strong>Cursos técnicos</strong>
+            <p>Administração e Desenvolvimento de Sistemas.</p>
+          </article>
+          <article>
+            <span>06</span>
+            <strong>Salas</strong>
+            <p>Cards separados para cada turma do portfólio.</p>
+          </article>
+          <article>
+            <span>PEI</span>
+            <strong>Fernando Pessoa</strong>
+            <p>Registros visuais, projetos e culminâncias.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-projects-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Projetos em Destaque</h2>
+        </div>
+
+        <div class="featured-projects-grid">
+          <article class="project-showcase-card reveal">
+            <div class="project-badge">3-B DS</div>
+            <h3>Apex Fusion</h3>
+            <p>
+              Conjunto de soluções digitais voltadas para informação, organização,
+              estudos, comércio eletrônico e experiências mobile.
+            </p>
+            <div class="project-tech">
+              <span>HTML5</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Kotlin</span>
+            </div>
+            <div class="carousel mini-carousel" id="carousel-portfolio-apex">
+              <div class="carousel-track">
+                <div class="carousel-slide active">
+                  <img src="assets/profjonatas/tcc/apex.jpeg" alt="Projeto Apex Fusion">
+                  <div class="slide-caption">Apex Fusion</div>
+                </div>
+                <div class="carousel-slide">
+                  <img src="assets/profjonatas/tcc/apex1.jpeg" alt="Tela do projeto Apex Fusion">
+                  <div class="slide-caption">Protótipo</div>
+                </div>
+                <div class="carousel-slide">
+                  <img src="assets/profjonatas/tcc/apex2.jpeg" alt="Equipe do projeto Apex Fusion">
+                  <div class="slide-caption">Equipe</div>
+                </div>
+              </div>
+              <button class="carousel-btn prev" type="button" onclick="prevSlide('portfolio-apex')">‹</button>
+              <button class="carousel-btn next" type="button" onclick="nextSlide('portfolio-apex')">›</button>
+            </div>
+          </article>
+
+          <article class="project-showcase-card reveal">
+            <div class="project-badge">3-B DS</div>
+            <h3>Black Tech</h3>
+            <p>
+              Projeto com foco em tecnologia, identidade visual, pesquisa, prototipação
+              e apresentação para banca.
+            </p>
+            <div class="project-tech">
+              <span>HTML5</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Banco de dados</span>
+            </div>
+            <div class="carousel mini-carousel" id="carousel-portfolio-black">
+              <div class="carousel-track">
+                <div class="carousel-slide active">
+                  <img src="assets/profjonatas/tcc/black.jpeg" alt="Projeto Black Tech">
+                  <div class="slide-caption">Black Tech</div>
+                </div>
+                <div class="carousel-slide">
+                  <img src="assets/profjonatas/tcc/black1.jpeg" alt="Registro do projeto Black Tech">
+                  <div class="slide-caption">Pesquisa</div>
+                </div>
+                <div class="carousel-slide">
+                  <img src="assets/profjonatas/tcc/black2.jpeg" alt="Apresentação do projeto Black Tech">
+                  <div class="slide-caption">Apresentação</div>
+                </div>
+              </div>
+              <button class="carousel-btn prev" type="button" onclick="prevSlide('portfolio-black')">‹</button>
+              <button class="carousel-btn next" type="button" onclick="nextSlide('portfolio-black')">›</button>
+            </div>
+          </article>
+
+          <article class="project-showcase-card reveal">
+            <div class="project-badge">3-B DS</div>
+            <h3>Cinco Pétalas</h3>
+            <p>
+              Projeto técnico apresentado em formato de portfólio, com registros de
+              desenvolvimento, testes, tela e apresentação final.
+            </p>
+            <div class="project-tech">
+              <span>HTML5</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Documentação</span>
+            </div>
+            <div class="carousel mini-carousel" id="carousel-portfolio-petalas">
+              <div class="carousel-track">
+                <div class="carousel-slide active">
+                  <img src="assets/profjonatas/tcc/petalas.jpeg" alt="Projeto Cinco Pétalas">
+                  <div class="slide-caption">Cinco Pétalas</div>
+                </div>
+                <div class="carousel-slide">
+                  <img src="assets/profjonatas/tcc/petalas2.jpeg" alt="Registro do projeto Cinco Pétalas">
+                  <div class="slide-caption">Desenvolvimento</div>
+                </div>
+                <div class="carousel-slide">
+                  <img src="assets/profjonatas/tcc/petalas5.jpeg" alt="Apresentação do projeto Cinco Pétalas">
+                  <div class="slide-caption">Entrega final</div>
+                </div>
+              </div>
+              <button class="carousel-btn prev" type="button" onclick="prevSlide('portfolio-petalas')">‹</button>
+              <button class="carousel-btn next" type="button" onclick="nextSlide('portfolio-petalas')">›</button>
+            </div>
+          </article>
+
+          <article class="project-showcase-card reveal">
+            <div class="project-badge">3-A ADM</div>
+            <h3>Projetos de Gestão</h3>
+            <p>
+              Registros de visitas, organização de grupos, apresentações, planos de
+              negócio e produções do curso técnico de Administração.
+            </p>
+            <div class="project-tech">
+              <span>Gestão</span>
+              <span>Pesquisa</span>
+              <span>Apresentação</span>
+              <span>Relatório</span>
+            </div>
+            <div class="carousel mini-carousel" id="carousel-portfolio-adm">
+              <div class="carousel-track">
+                <div class="carousel-slide active">
+                  <img src="assets/profjonatas/Adm/Braskem/2025-09-15-13.46.49_969bc1b0.jpg" alt="Projeto de Administração">
+                  <div class="slide-caption">Braskem</div>
+                </div>
+                <div class="carousel-slide">
+                  <img src="assets/profjonatas/Adm/faculdade/IMG-20250915-WA0074.jpg" alt="Visita de Administração na faculdade">
+                  <div class="slide-caption">Faculdade</div>
+                </div>
+                <div class="carousel-slide">
+                  <img src="assets/profjonatas/CIEE/IMG-20250915-WA0093.jpg" alt="Registro CIEE de Administração">
+                  <div class="slide-caption">CIEE</div>
+                </div>
+              </div>
+              <button class="carousel-btn prev" type="button" onclick="prevSlide('portfolio-adm')">‹</button>
+              <button class="carousel-btn next" type="button" onclick="nextSlide('portfolio-adm')">›</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio-page-section" id="ds">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Desenvolvimento de Sistemas</h2>
+        </div>
+
+        <div class="portfolio-class-grid">
+          <article class="portfolio-class-card premium-class-card reveal">
+            <h3>3-B</h3>
+            <p>Portfólios de projetos completos, práticas integradoras e trabalhos finais.</p>
+            <a class="course-arrow" href="ds.html#ds-3b">Abrir sala →</a>
+          </article>
+
+          <article class="portfolio-class-card premium-class-card reveal">
+            <h3>2-A</h3>
+            <p>Produções de lógica, HTML, CSS, JavaScript, banco de dados e versionamento.</p>
+            <a class="course-arrow" href="ds.html#ds-2a">Abrir sala →</a>
+          </article>
+
+          <article class="portfolio-class-card premium-class-card reveal">
+            <h3>2-D</h3>
+            <p>Projetos de páginas, sistemas simples, resolução de problemas e documentação.</p>
+            <a class="course-arrow" href="ds.html#ds-2d">Abrir sala →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio-page-section alt" id="adm">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Administração</h2>
+        </div>
+
+        <div class="portfolio-class-grid">
+          <article class="portfolio-class-card premium-class-card reveal">
+            <h3>3-A</h3>
+            <p>Portfólios de gestão, finanças, empreendedorismo e organização de projetos.</p>
+            <a class="course-arrow" href="adm.html#adm-3a">Abrir sala →</a>
+          </article>
+
+          <article class="portfolio-class-card premium-class-card reveal">
+            <h3>2-B</h3>
+            <p>Produções de pesquisa de mercado, rotinas administrativas e apresentações em grupo.</p>
+            <a class="course-arrow" href="adm.html#adm-2b">Abrir sala →</a>
+          </article>
+
+          <article class="portfolio-class-card premium-class-card reveal">
+            <h3>2-C</h3>
+            <p>Projetos de empresa, eventos, registros técnicos e atividades do itinerário.</p>
+            <a class="course-arrow" href="adm.html#adm-2c">Abrir sala →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="supabase-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
