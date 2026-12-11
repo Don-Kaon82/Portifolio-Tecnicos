@@ -591,3 +591,43 @@ renderAllCarouselMedia().then(() => {
     updateCarousel(carouselId);
   });
 });
+// Galerias de visitas técnicas e tema para as páginas do portfólio.
+(() => {
+  const fotos = {
+    sebrae: ["img/visitas/sebrae/WhatsApp Image 2026-12-08 at 20.51.16.jpeg", "img/visitas/sebrae/WhatsApp Image 2026-12-08 at 20.51.161.jpeg", "img/visitas/sebrae/WhatsApp Image 2026-12-08 at 20.51.18w.jpeg", "img/visitas/sebrae/WhatsApp Image 2026-12-08 at 20.51.199.jpeg"],
+    ciee: ["img/visitas/ciee/WhatsApp Image 2026-12-08 at 20.51.17.jpeg", "img/visitas/ciee/WhatsApp Image 2026-12-08 at 20.51.173.jpeg", "img/visitas/ciee/WhatsApp Image 2026-12-08 at 20.51.178.jpeg"],
+    fiap: ["img/visitas/fiap/WhatsApp Image 2026-12-11 at 14.04.01.jpeg", "img/visitas/fiap/WhatsApp Image 2026-12-11 at 14.04.37.jpeg", "img/visitas/fiap/WhatsApp Image 2026-12-11 at 14.04.38.jpeg", "img/visitas/fiap/WhatsApp Image 2026-12-11 at 14.04.39.jpeg", "img/visitas/fiap/WhatsApp Image 2026-12-10 at 16.55.23.jpeg", "img/visitas/fiap/WhatsApp Image 2026-12-08 at 20.50.52.jpeg"]
+  };
+  const modal = document.querySelector("#gallery-modal");
+  const box = document.querySelector(".photo-lightbox");
+  const showPhoto = (src, alt) => {
+    if (!box) return;
+    const image = box.querySelector("img"); image.src = src; image.alt = alt || "Foto ampliada";
+    box.classList.add("is-open"); box.setAttribute("aria-hidden", "false");
+  };
+  document.querySelectorAll("[data-gallery]").forEach(card => card.addEventListener("click", () => {
+    const grid = modal?.querySelector("#gallery-grid"); if (!grid) return;
+    modal.querySelector("#gallery-title").textContent = card.dataset.title || "Visita";
+    grid.replaceChildren();
+    (fotos[card.dataset.gallery] || []).forEach((src, i) => {
+      const image = document.createElement("img"); image.src = src; image.alt = `Registro ${i + 1} da visita ao ${card.dataset.title}`; image.loading = "lazy";
+      image.addEventListener("click", () => showPhoto(src, image.alt)); grid.append(image);
+    });
+    modal.classList.add("is-open"); modal.setAttribute("aria-hidden", "false"); document.body.style.overflow = "hidden";
+  }));
+  const close = () => { modal?.classList.remove("is-open"); modal?.setAttribute("aria-hidden", "true"); document.body.style.overflow = ""; };
+  modal?.querySelectorAll("[data-close-gallery]").forEach(el => el.addEventListener("click", close));
+  box?.addEventListener("click", event => { if (event.target === box || event.target.closest("button")) { box.classList.remove("is-open"); box.setAttribute("aria-hidden", "true"); } });
+  document.querySelectorAll(".course-photo-grid img").forEach(image => image.addEventListener("click", () => showPhoto(image.src, image.alt)));
+  document.addEventListener("keydown", event => { if (event.key === "Escape") { close(); box?.classList.remove("is-open"); box?.setAttribute("aria-hidden", "true"); } });
+  if (document.body.matches(".visitas-page,.portfolio-course-page")) {
+    const button = document.querySelector(".theme-toggle");
+    const setTheme = theme => {
+      document.body.dataset.theme = theme; localStorage.setItem("fp-portfolio-theme", theme);
+      const light = theme === "light"; button?.setAttribute("aria-label", light ? "Ativar tema escuro" : "Ativar tema claro");
+      if (button?.firstElementChild) button.firstElementChild.textContent = light ? "☾" : "☀";
+    };
+    setTheme(localStorage.getItem("fp-portfolio-theme") || "dark");
+    button?.addEventListener("click", () => setTheme(document.body.dataset.theme === "light" ? "dark" : "light"));
+  }
+})();
